@@ -37,12 +37,18 @@
         ],
         "custom_indexes": {
             "4": [
-                "IDK_JAV1",
+                "panda_om",
                 "Oxemeron",
                 "Dɪᴇ Aɴᴏɴʏᴍɪᴛᴀ̈ᴛ",
+                "NΛΣŁ",
                 "wgoodnightw",
-                "panda_om",
-                "NΛΣŁ"
+                "IDK_JAV1"
+            ],
+            "3": [
+                "RohandrileVR"
+            ],
+            "10": [
+                "༒d̷a̷r̷i̷1̷8̷༒"
             ],
             "7": [
                 "DarkFoxVT"
@@ -52,12 +58,6 @@
             ],
             "6": [
                 "mrbb88"
-            ],
-            "10": [
-                "༒d̷a̷r̷i̷1̷8̷༒"
-            ],
-            "3": [
-                "RohandrileVR"
             ],
             "12": [
                 "JØT₳_M̶B̶",
@@ -69,10 +69,10 @@
             ],
             "5": [
                 "༒N̴y̴x̴x̴ ༒",
-                "YARISSA",
+                "Soso 2020",
                 "『ϟsxϟ』ツ",
                 "biliustick48",
-                "Soso 2020"
+                "YARISSA"
             ],
             "1": [
                 "XBaironXDev",
@@ -129,69 +129,69 @@
             "Banners1"
         ],
         "custom_indexes": {
-            "6": [
-                "snake45655"
-            ],
-            "4": [
-                "Kimmy0419",
-                "ArithKtv",
-                "lokito_sen",
-                "ღJackღ",
-                "EdVanGohg"
-            ],
             "5": [
-                "Huntercito",
                 "~ X y r o ~",
-                "˚֍selenaఌ༅ ˙·",
-                "EnzoNova",
+                "Erill․♥",
+                "Huntercito",
                 "ღᴋᴀᴍɪᴍɪ",
                 "FluffyBabe",
                 "misi-quest",
-                "༒LuXxX༒",
                 "Ｋｏｒｄｅｘ",
-                "m e o ᴡ",
-                "Erill․♥",
-                "Just Wirm",
+                "༒LuXxX༒",
                 "Blumonsterghoul",
+                "OsitoPauPau",
+                "Just Wirm",
                 "ReikaVermysthra",
-                "OsitoPauPau"
+                "EnzoNova",
+                "˚֍selenaఌ༅ ˙·",
+                "m e o ᴡ"
+            ],
+            "4": [
+                "lokito_sen",
+                "ღJackღ",
+                "Kimmy0419",
+                "EdVanGohg",
+                "ArithKtv"
+            ],
+            "16": [
+                "ISLA DEL PECADO",
+                "GERMAN002"
+            ],
+            "13": [
+                "ShadowN01"
+            ],
+            "2": [
+                "KazumiiVT"
+            ],
+            "8": [
+                "Dios Carmesi"
             ],
             "7": [
                 "konflakes_",
                 "Konflakes"
             ],
-            "16": [
-                "GERMAN002",
-                "ISLA DEL PECADO"
-            ],
-            "15": [
-                "運вυηηуѕєηραι運",
-                "LordZeroRe",
-                "Damimilktea"
-            ],
             "1": [
                 "Yukι-Nαgαto"
-            ],
-            "13": [
-                "ShadowN01"
-            ],
-            "14": [
-                "SweetMochi0"
-            ],
-            "8": [
-                "Dios Carmesi"
             ],
             "12": [
                 "_Wilker_D_Soto_"
             ],
+            "14": [
+                "SweetMochi0"
+            ],
             "9": [
                 "Edielღ༒"
             ],
+            "15": [
+                "LordZeroRe",
+                "Damimilktea",
+                "運вυηηуѕєηραι運"
+            ],
+            "6": [
+                "snake45655"
+            ],
             "11": [
                 "Zaykran"
-            ],
-            "2": [
-                "KazumiiVT"
             ]
         }
     },
@@ -214,40 +214,13 @@
     },
     {
         "ranks": [
-            "DJ"
+            "Co-owner4"
         ],
         "users": [
-            "_Wilker_D_Soto_",
-            "snake45655"
+            "RohandrileVR"
         ],
         "groups": [
-            "DJ"
-        ]
-    },
-    {
-        "ranks": [
-            "Caotic"
-        ],
-        "users": [
-            "ArithKtv",
-            "EdVanGohg",
-            "Kimmy0419",
-            "lokito_sen",
-            "ღJackღ"
-        ],
-        "groups": [
-            "Caotic"
-        ]
-    },
-    {
-        "ranks": [
-            "Bartender"
-        ],
-        "users": [
-            "DarkFoxVT"
-        ],
-        "groups": [
-            "Bartender"
+            "Co-owner4"
         ]
     },
     {
@@ -277,37 +250,17 @@
     },
     {
         "ranks": [
-            "ManagerDancer"
+            "Caotic"
         ],
         "users": [
-            "konflakes_"
+            "ArithKtv",
+            "EdVanGohg",
+            "Kimmy0419",
+            "lokito_sen",
+            "ღJackღ"
         ],
         "groups": [
-            "ManagerDancer"
-        ]
-    },
-    {
-        "ranks": [
-            "Owner"
-        ],
-        "users": [
-            "GERMAN002"
-        ],
-        "groups": [
-            "Owner"
-        ]
-    },
-    {
-        "ranks": [
-            "Moonlight"
-        ],
-        "users": [
-            "Damimilktea",
-            "LordZeroRe",
-            "運вυηηуѕєηραι運"
-        ],
-        "groups": [
-            "Moonlight"
+            "Caotic"
         ]
     },
     {
@@ -323,6 +276,73 @@
         ],
         "groups": [
             "Co-owner1"
+        ]
+    },
+    {
+        "ranks": [
+            "Owner"
+        ],
+        "users": [
+            "GERMAN002"
+        ],
+        "groups": [
+            "Owner"
+        ]
+    },
+    {
+        "ranks": [
+            "AdminFemboy"
+        ],
+        "users": [
+            "KazumiiVT"
+        ],
+        "groups": [
+            "AdminFemboy"
+        ]
+    },
+    {
+        "ranks": [
+            "ManagerDancer"
+        ],
+        "users": [
+            "konflakes_"
+        ],
+        "groups": [
+            "ManagerDancer"
+        ]
+    },
+    {
+        "ranks": [
+            "Bartender"
+        ],
+        "users": [
+            "DarkFoxVT"
+        ],
+        "groups": [
+            "Bartender"
+        ]
+    },
+    {
+        "ranks": [
+            "DJ"
+        ],
+        "users": [
+            "_Wilker_D_Soto_",
+            "snake45655"
+        ],
+        "groups": [
+            "DJ"
+        ]
+    },
+    {
+        "ranks": [
+            "Co-owner2"
+        ],
+        "users": [
+            "Konflakes"
+        ],
+        "groups": [
+            "Co-owner2"
         ]
     },
     {
@@ -349,24 +369,15 @@
     },
     {
         "ranks": [
-            "Co-owner3"
+            "Moonlight"
         ],
         "users": [
-            "mrbb88"
+            "Damimilktea",
+            "LordZeroRe",
+            "運вυηηуѕєηραι運"
         ],
         "groups": [
-            "Co-owner3"
-        ]
-    },
-    {
-        "ranks": [
-            "Co-owner2"
-        ],
-        "users": [
-            "Konflakes"
-        ],
-        "groups": [
-            "Co-owner2"
+            "Moonlight"
         ]
     },
     {
@@ -382,24 +393,13 @@
     },
     {
         "ranks": [
-            "Co-owner4"
+            "Co-owner3"
         ],
         "users": [
-            "RohandrileVR"
+            "mrbb88"
         ],
         "groups": [
-            "Co-owner4"
-        ]
-    },
-    {
-        "ranks": [
-            "AdminFemboy"
-        ],
-        "users": [
-            "KazumiiVT"
-        ],
-        "groups": [
-            "AdminFemboy"
+            "Co-owner3"
         ]
     },
     {
