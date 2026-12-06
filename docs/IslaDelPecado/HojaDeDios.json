@@ -305,17 +305,6 @@
     },
     {
         "ranks": [
-            "InversorA"
-        ],
-        "users": [
-            "SweetMochi0"
-        ],
-        "groups": [
-            "InversorA"
-        ]
-    },
-    {
-        "ranks": [
             "Owner"
         ],
         "users": [
@@ -323,6 +312,17 @@
         ],
         "groups": [
             "Owner"
+        ]
+    },
+    {
+        "ranks": [
+            "InversorA"
+        ],
+        "users": [
+            "SweetMochi0"
+        ],
+        "groups": [
+            "InversorA"
         ]
     },
     {
